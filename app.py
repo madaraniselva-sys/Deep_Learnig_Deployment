@@ -1,9 +1,8 @@
 # 1. Import Libraries
-
-import streamlit as st
-import tensorflow as tf
-import numpy as np
-from PIL import Image, ImageOps
+ import streamlit as st
+ import tensorflow as tf
+ import numpy as np
+ from PIL import Image, ImageOps
 
 
 # 2. Load Trained CNN Model
